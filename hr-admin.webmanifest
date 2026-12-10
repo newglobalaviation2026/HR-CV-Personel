@@ -1,0 +1,25 @@
+{
+  "id": "./cloud.html",
+  "name": "Global Aviation HR & CV",
+  "short_name": "GA HR & CV",
+  "description": "Global Aviation Personnel Management",
+  "start_url": "./cloud.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#152838",
+  "theme_color": "#152838",
+  "icons": [
+    {
+      "src": "./hr-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./hr-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
